@@ -1,0 +1,16 @@
+DIVYA RESIDENTIAL BUILDER - website files
+
+Live karna:
+  1. ZIP ko pehle Extract karein (GitHub ZIP ko khud nahi kholta).
+  2. GitHub repo > Add file > Upload files > saari files select karke daalein > Commit changes.
+  3. Settings > Pages > Branch: main > Save.
+  Domain par HTTPS chalu rakhein, tabhi "Install App" popup aayega.
+
+Badalna ho to sirf data.js kholein:
+  CONFIG  - phone, WhatsApp, address, adviser photo, RERA number, demo:false
+  ADVICE  - property advice ke sawaal jawaab
+  PROPS   - property cards (size, rate, photo)
+  RATES   - per sq ft rate list
+  DOCS, PLACES, GALLERY - baaki pages
+
+Photo: naam.webp (900px chaudi) isi jagah upload karein, phir data.js ke PROPS me naam likhein.
